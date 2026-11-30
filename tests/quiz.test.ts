@@ -19,4 +19,9 @@ describe("Quiz com pontuação", () => {
     expect(() => calcularPontuacao(perguntas, [1, 7])).toThrow(ErroDeQuiz);
     expect(() => calcularPontuacao(perguntas, [1, 7])).toThrow("Resposta fora das alternativas na pergunta 2");
   });
+
+  it("Cenário 4: quiz sem perguntas é recusado", () => {
+    expect(() => calcularPontuacao([], [])).toThrow(ErroDeQuiz);
+    expect(() => calcularPontuacao([], [])).toThrow("O quiz precisa ter ao menos uma pergunta");
+  });
 });
