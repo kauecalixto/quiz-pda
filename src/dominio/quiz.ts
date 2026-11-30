@@ -18,6 +18,9 @@ export interface Pontuacao {
 }
 
 export function calcularPontuacao(perguntas: Pergunta[], respostas: number[]): Pontuacao {
+  if (perguntas.length === 0) {
+    throw new ErroDeQuiz("O quiz precisa ter ao menos uma pergunta");
+  }
   if (respostas.length !== perguntas.length) {
     throw new ErroDeQuiz(
       `Esperadas ${perguntas.length} respostas, recebidas ${respostas.length}`,
@@ -34,6 +37,6 @@ export function calcularPontuacao(perguntas: Pergunta[], respostas: number[]): P
     }
   });
   const total = perguntas.length;
-  const percentual = total === 0 ? 0 : Math.round((acertos / total) * 100);
+  const percentual = Math.round((acertos / total) * 100);
   return { acertos, total, percentual };
 }
