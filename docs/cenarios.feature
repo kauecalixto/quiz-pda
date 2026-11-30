@@ -15,3 +15,8 @@ Funcionalidade: Quiz com pontuação
     Dado um quiz com 2 perguntas de 3 alternativas cada
     Quando respondo a alternativa 8 na segunda pergunta
     Então o quiz recusa com a mensagem "Resposta fora das alternativas na pergunta 2"
+
+  Cenário: Quiz sem perguntas é recusado
+    Dado um quiz sem nenhuma pergunta
+    Quando peço a pontuação
+    Então o quiz recusa com a mensagem "O quiz precisa ter ao menos uma pergunta"
