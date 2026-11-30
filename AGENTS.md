@@ -28,3 +28,6 @@ Cada cenário do `.feature` tem um teste de mesmo número em `tests/`.
 - **BLOQUEIA**: viola R1, R2 ou R3, ou quebra um cenário existente.
 - **SUGESTÃO**: melhoria de legibilidade ou clareza, sem violar regra.
 - **DÚVIDA**: o diff não deixa claro se a regra foi respeitada.
+
+## Agente revisor
+Os arquivos do agente e da skill ficam em `.agents/` (agente em `.agents/agents/revisor.md`, skill em `.agents/skills/revisao-quiz-pda/SKILL.md`). O Claude Code só carrega agentes e skills de `.claude/`, então existe uma cópia idêntica em `.claude/agents/` e `.claude/skills/`. Ao mudar um, mude o outro.
