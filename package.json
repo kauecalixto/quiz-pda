@@ -1,0 +1,24 @@
+{
+  "name": "quiz-pda",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Quiz de perguntas e respostas com pontuação, projeto da PDA",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "tsx src/cli/index.ts",
+    "build": "tsc -p tsconfig.build.json",
+    "test": "vitest run",
+    "lint": "eslint src tests",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^26.6.11",
+    "eslint": "^10.16.0",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.74.0",
+    "vitest": "^5.1.2"
+  }
+}
